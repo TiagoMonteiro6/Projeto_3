@@ -1,0 +1,1 @@
+alert("Este texto vem de um ficheiro de JavaScript externo!");
